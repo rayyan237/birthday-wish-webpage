@@ -1,12 +1,12 @@
 export const BIRTHDAY_CONFIG = {
-  recipientName: "Srinivasu",
-  senderName: "Your Special Someone",
+  recipientName: "Pakeeza",
+  senderName: "Faizan",
   heroQuestion: "Are you excited for what's next?",
   balloonWords: ["You", "are", "so", "special"] as const,
   wishText: "Close your eyes & make a wish",
   bouquetTitle: "Your Rose Bouquet",
   envelopeTitle: "A Message From My Heart",
-  letterGreeting: "Dear Srinivasu,",
+  letterGreeting: "Dear Pakeeza,",
   letterParagraphs: [
     "Happy Birthday to someone truly special!",
     "You are my Best, Always There, Sweet Soul, and I'm so grateful to have you in my life.",
