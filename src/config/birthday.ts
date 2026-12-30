@@ -21,9 +21,9 @@ export const BIRTHDAY_CONFIG = {
 } as const;
 
 export const PRELOAD_IMAGES = [
-  "/images/hero-bears.jpg",
-  "/images/rose-bouquet.jpg",
-  "/images/gift-box.jpg",
-  "/images/letter-sticker.jpg",
-  "/images/final-bears.jpg",
+  "/images/hero-bears.png",
+  "/images/rose-bouquet.png",
+  "/images/gift-box.png",
+  "/images/letter-sticker.png",
+  "/images/final-bears.png",
 ] as const;

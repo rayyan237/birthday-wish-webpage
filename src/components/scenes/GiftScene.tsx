@@ -52,7 +52,7 @@ export function GiftScene({ onNext }: GiftSceneProps) {
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0, y: -22, scale: 0.96 }}
       transition={{ duration: 0.48, ease: [0.22, 1, 0.36, 1] }}
-      className="flex min-h-[100svh] w-full flex-col items-center justify-center px-5 py-12 text-center"
+      className="flex min-h-[100svh] w-full flex-col items-center justify-center px-5 pt-6 pb-16 text-center"
     >
       <motion.h2
         initial={{ opacity: 0, y: 12 }}
@@ -85,13 +85,13 @@ export function GiftScene({ onNext }: GiftSceneProps) {
         whileHover={!opening ? { scale: 1.08 } : undefined}
         whileTap={!opening ? { scale: 0.92 } : undefined}
         transition={{ type: "spring", stiffness: 240, damping: 16 }}
-        className="relative mt-8 cursor-pointer focus:outline-none"
+        className="relative mt-6 cursor-pointer focus:outline-none"
       >
         <img
-          src="/images/gift-box.jpg"
+          src="/images/gift-box.png"
           alt="Pink striped birthday gift box with a bow"
           draggable={false}
-          className={`blend-multiply h-44 w-44 sm:h-56 sm:w-56 select-none object-contain ${
+          className={`h-44 w-44 sm:h-56 sm:w-56 select-none object-contain drop-shadow-[0_14px_24px_rgba(122,36,61,0.16)] ${
             !opening ? "animate-wiggle-gift" : ""
           }`}
         />

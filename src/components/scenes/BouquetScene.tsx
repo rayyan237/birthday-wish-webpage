@@ -21,7 +21,7 @@ export function BouquetScene({ onNext }: BouquetSceneProps) {
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0, y: -22, scale: 0.97 }}
       transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-      className="flex min-h-[100svh] w-full flex-col items-center justify-center px-5 py-12 text-center"
+      className="flex min-h-[100svh] w-full flex-col items-center justify-center px-5 pt-6 pb-16 text-center"
     >
       <motion.h2
         initial={{ opacity: 0, y: 12 }}
@@ -39,15 +39,15 @@ export function BouquetScene({ onNext }: BouquetSceneProps) {
         initial={{ opacity: 0, scale: 0.82, rotate: -4 }}
         animate={{ opacity: 1, scale: 1, rotate: 0 }}
         transition={{ type: "spring", stiffness: 150, damping: 15, delay: 0.14 }}
-        className="relative my-6 w-full max-w-[270px] sm:max-w-[320px] md:max-w-[360px]"
+        className="relative my-4 w-full max-w-[250px] sm:max-w-[300px] md:max-w-[340px]"
       >
         <motion.img
-          src="/images/rose-bouquet.jpg"
+          src="/images/rose-bouquet.png"
           alt="A romantic bouquet of red roses wrapped in cream paper with a red satin ribbon"
           draggable={false}
           animate={{ y: [0, -8, 0], rotate: [-1.2, 1.2, -1.2] }}
           transition={{ duration: 5.2, repeat: Infinity, ease: "easeInOut" }}
-          className="blend-multiply h-auto w-full select-none object-contain"
+          className="mx-auto max-h-[46svh] w-auto select-none object-contain drop-shadow-[0_14px_24px_rgba(122,36,61,0.16)]"
         />
       </motion.div>
 

@@ -47,13 +47,13 @@ export function HeroScene({ onNext }: HeroSceneProps) {
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0, y: -22, scale: 0.97 }}
       transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-      className="flex min-h-[100svh] w-full flex-col items-center justify-center px-5 py-12 text-center"
+      className="flex min-h-[100svh] w-full flex-col items-center justify-center px-5 pt-6 pb-16 text-center"
     >
       <motion.h1
         initial={{ opacity: 0, y: 14, scale: 0.96 }}
         animate={{ opacity: 1, y: 0, scale: 1 }}
         transition={{ type: "spring", stiffness: 200, damping: 18, delay: 0.08 }}
-        className="font-script text-5xl leading-[1.08] text-berry-700 sm:text-6xl md:text-7xl drop-shadow-[0_2px_10px_rgba(255,255,255,0.6)]"
+        className="font-script text-4xl leading-[1.08] text-berry-700 sm:text-6xl md:text-7xl drop-shadow-[0_2px_10px_rgba(255,255,255,0.6)]"
       >
         Happy Birthday,
         <br />
@@ -64,15 +64,15 @@ export function HeroScene({ onNext }: HeroSceneProps) {
         initial={{ opacity: 0, scale: 0.88 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ type: "spring", stiffness: 170, damping: 16, delay: 0.18 }}
-        className="relative mt-2 mb-3 w-full max-w-[290px] sm:max-w-[330px] md:max-w-[360px]"
+        className="relative my-2 w-full max-w-[260px] sm:max-w-[310px] md:max-w-[350px]"
       >
         <motion.img
-          src="/images/hero-bears.jpg"
+          src="/images/hero-bears.png"
           alt="Cute brown bear and panda celebrating with a birthday cake"
           draggable={false}
           animate={{ y: [0, -6, 0] }}
           transition={{ duration: 4.2, repeat: Infinity, ease: "easeInOut" }}
-          className="blend-multiply h-auto w-full select-none object-contain"
+          className="mx-auto max-h-[38svh] w-auto select-none object-contain drop-shadow-[0_12px_20px_rgba(122,36,61,0.12)]"
         />
       </motion.div>
 
@@ -89,7 +89,7 @@ export function HeroScene({ onNext }: HeroSceneProps) {
         initial={{ opacity: 0, y: 14 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ type: "spring", stiffness: 220, damping: 18, delay: 0.45 }}
-        className="relative mt-5 flex items-center justify-center gap-4"
+        className="relative mt-4 flex items-center justify-center gap-4"
       >
         <motion.button
           type="button"

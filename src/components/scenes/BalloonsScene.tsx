@@ -181,7 +181,7 @@ export function BalloonsScene({ onNext }: BalloonsSceneProps) {
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0, y: -22, scale: 0.97 }}
       transition={{ duration: 0.48, ease: [0.22, 1, 0.36, 1] }}
-      className="flex min-h-[100svh] w-full flex-col items-center justify-center px-5 py-12 text-center"
+      className="flex min-h-[100svh] w-full flex-col items-center justify-center px-5 pt-6 pb-16 text-center"
     >
       <motion.h2
         initial={{ opacity: 0, y: 12 }}
@@ -192,17 +192,17 @@ export function BalloonsScene({ onNext }: BalloonsSceneProps) {
         Pop all 4 balloons
       </motion.h2>
 
-      <p className="mt-2 text-xs sm:text-sm text-berry-800/65">
+      <p className="mt-1.5 text-xs sm:text-sm text-berry-800/65">
         {allPopped ? "Yes, truly you!" : `Tap each balloon (${popped.length}/4)`}
       </p>
 
-      <div className="mt-8 grid grid-cols-2 gap-x-8 gap-y-6 sm:gap-x-14 sm:gap-y-8">
+      <div className="mt-5 grid grid-cols-2 gap-x-8 gap-y-4 sm:gap-x-14 sm:gap-y-6">
         {BALLOONS.map((b) => {
           const isPopped = popped.includes(b.id);
           return (
             <div
               key={b.id}
-              className="relative flex h-36 w-28 sm:h-44 sm:w-32 items-center justify-center"
+              className="relative flex h-32 w-24 sm:h-40 sm:w-32 items-center justify-center"
             >
               <AnimatePresence mode="wait">
                 {!isPopped ? (

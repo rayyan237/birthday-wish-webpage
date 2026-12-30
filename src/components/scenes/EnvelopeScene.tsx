@@ -177,7 +177,7 @@ export function EnvelopeScene({ onNext }: EnvelopeSceneProps) {
               <div
                 ref={letterRef}
                 data-lenis-prevent
-                className="letter-scroll max-h-[360px] sm:max-h-[400px] overflow-y-auto pr-4 pb-12"
+                className="letter-scroll max-h-[340px] sm:max-h-[390px] overflow-y-auto pr-5 pb-14"
               >
                 <p className="font-handwriting text-2xl sm:text-[26px] font-bold text-berry-700">
                   {BIRTHDAY_CONFIG.letterGreeting}
@@ -206,11 +206,11 @@ export function EnvelopeScene({ onNext }: EnvelopeSceneProps) {
 
               {/* Tiny cute kittens sticker in bottom-right corner */}
               <img
-                src="/images/letter-sticker.jpg"
+                src="/images/letter-sticker.png"
                 alt=""
                 aria-hidden="true"
                 draggable={false}
-                className="blend-multiply pointer-events-none absolute bottom-2.5 right-3 h-16 w-16 sm:h-[72px] sm:w-[72px] select-none object-contain"
+                className="pointer-events-none absolute bottom-2 right-5 h-16 w-16 sm:h-[72px] sm:w-[72px] select-none object-contain"
               />
             </div>
 

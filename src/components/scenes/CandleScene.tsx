@@ -225,7 +225,7 @@ export function CandleScene({ onNext, onDimChange }: CandleSceneProps) {
               transition={{ type: "spring", stiffness: 180, damping: 18, delay: 0.25 }}
               className="pointer-events-none absolute inset-0 flex items-center justify-center pt-10"
             >
-              <p className="wish-glow font-script text-4xl sm:text-5xl text-white leading-tight">
+              <p className="wish-glow rounded-2xl bg-[#2a121b]/40 px-5 py-2.5 backdrop-blur-[3px] font-script text-3xl sm:text-5xl text-white leading-tight">
                 Close your eyes
                 <br />
                 &amp; make a wish
