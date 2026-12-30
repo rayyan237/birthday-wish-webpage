@@ -20,6 +20,13 @@ export const BIRTHDAY_CONFIG = {
   finalSubtitle: "Once again, Happy Birthday",
 } as const;
 
+export const COUNTDOWN_CONFIG = {
+  recipientName: "Pakeeza",
+  targetDateIso: "2027-01-03T00:00:00+05:00",
+  targetDisplay: "3rd January, 2027",
+  surpriseUrl: "https://a-birthday-wish-webpage.vercel.app/",
+} as const;
+
 export const PRELOAD_IMAGES = [
   "/images/hero-bears.png",
   "/images/rose-bouquet.png",
